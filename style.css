@@ -1,0 +1,60 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FUNDO */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FCFEF0;
+  color: #002C3A;
+  padding: 20px;
+}
+
+/* TÍTULO */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+/* SEÇÕES */
+section {
+  margin-bottom: 40px;
+}
+
+section h2 {
+  margin-bottom: 15px;
+  border-bottom: 2px solid #002C3A;
+  padding-bottom: 5px;
+}
+
+/* CARDS */
+section div {
+  background: #2A4E6C;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* HOVER */
+section div:hover {
+  transform: scale(1.02);
+  background: #262626;
+}
+
+/* TEXTOS */
+h3 {
+  color: #BFF7FF;
+  margin-bottom: 5px;
+}
+
+p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
